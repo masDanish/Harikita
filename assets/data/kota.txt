@@ -1,0 +1,150 @@
+Jakarta|DKI Jakarta|-6.2|106.82
+Bogor|Jawa Barat|-6.6|106.8
+Puncak|Jawa Barat|-6.7|106.99
+Bandung|Jawa Barat|-6.91|107.61
+Lembang|Jawa Barat|-6.81|107.62
+Garut|Jawa Barat|-7.22|107.9
+Pangandaran|Jawa Barat|-7.7|108.65
+Cirebon|Jawa Barat|-6.72|108.55
+Sukabumi|Jawa Barat|-6.92|106.93
+Anyer|Banten|-6.06|105.92
+Tangerang|Banten|-6.18|106.63
+Semarang|Jawa Tengah|-6.97|110.42
+Solo|Jawa Tengah|-7.57|110.82
+Magelang|Jawa Tengah|-7.48|110.22
+Borobudur|Jawa Tengah|-7.608|110.204
+Dieng|Jawa Tengah|-7.21|109.91
+Karimunjawa|Jawa Tengah|-5.85|110.43
+Yogyakarta|DI Yogyakarta|-7.8|110.37
+Gunungkidul|DI Yogyakarta|-8.1|110.6
+Surabaya|Jawa Timur|-7.26|112.75
+Malang|Jawa Timur|-7.98|112.63
+Batu|Jawa Timur|-7.87|112.52
+Gunung Bromo|Jawa Timur|-7.94|112.95
+Banyuwangi|Jawa Timur|-8.22|114.37
+Kawah Ijen|Jawa Timur|-8.06|114.24
+Jember|Jawa Timur|-8.17|113.7
+Denpasar|Bali|-8.65|115.22
+Kuta|Bali|-8.72|115.17
+Canggu|Bali|-8.65|115.13
+Seminyak|Bali|-8.69|115.16
+Ubud|Bali|-8.51|115.26
+Uluwatu|Bali|-8.83|115.09
+Nusa Dua|Bali|-8.8|115.23
+Bedugul|Bali|-8.28|115.17
+Kintamani|Bali|-8.24|115.33
+Nusa Penida|Bali|-8.73|115.54
+Lovina|Bali|-8.16|115.03
+Mataram|NTB|-8.58|116.12
+Mandalika|NTB|-8.9|116.3
+Gili Trawangan|NTB|-8.35|116.04
+Gunung Rinjani|NTB|-8.41|116.46
+Sumbawa Besar|NTB|-8.49|117.42
+Labuan Bajo|NTT|-8.49|119.88
+Pulau Padar|NTT|-8.66|119.57
+Pulau Komodo|NTT|-8.58|119.44
+Ende|NTT|-8.84|121.66
+Kelimutu|NTT|-8.77|121.82
+Kupang|NTT|-10.17|123.61
+Waingapu|NTT|-9.66|120.26
+Medan|Sumatera Utara|3.59|98.67
+Danau Toba|Sumatera Utara|2.68|98.86
+Berastagi|Sumatera Utara|3.19|98.51
+Bukit Lawang|Sumatera Utara|3.55|98.12
+Nias|Sumatera Utara|1.1|97.6
+Banda Aceh|Aceh|5.55|95.32
+Sabang|Aceh|5.89|95.32
+Padang|Sumatera Barat|-0.95|100.35
+Bukittinggi|Sumatera Barat|-0.31|100.37
+Mentawai|Sumatera Barat|-2.1|99.65
+Pekanbaru|Riau|0.51|101.45
+Batam|Kepulauan Riau|1.08|104.03
+Bintan|Kepulauan Riau|1.14|104.42
+Jambi|Jambi|-1.61|103.61
+Kerinci|Jambi|-1.7|101.26
+Palembang|Sumatera Selatan|-2.98|104.76
+Bengkulu|Bengkulu|-3.8|102.27
+Bandar Lampung|Lampung|-5.43|105.26
+Belitung|Bangka Belitung|-2.74|107.64
+Pangkalpinang|Bangka Belitung|-2.13|106.11
+Pontianak|Kalimantan Barat|-0.03|109.33
+Singkawang|Kalimantan Barat|0.9|108.98
+Tanjung Puting|Kalimantan Tengah|-3.05|111.92
+Banjarmasin|Kalimantan Selatan|-3.32|114.59
+Balikpapan|Kalimantan Timur|-1.27|116.83
+Samarinda|Kalimantan Timur|-0.5|117.15
+Nusantara (IKN)|Kalimantan Timur|-0.97|116.7
+Derawan|Kalimantan Timur|2.28|118.24
+Tarakan|Kalimantan Utara|3.3|117.63
+Makassar|Sulawesi Selatan|-5.14|119.42
+Tana Toraja|Sulawesi Selatan|-2.97|119.9
+Tanjung Bira|Sulawesi Selatan|-5.61|120.46
+Kendari|Sulawesi Tenggara|-3.99|122.51
+Wakatobi|Sulawesi Tenggara|-5.32|123.59
+Palu|Sulawesi Tengah|-0.9|119.87
+Togean|Sulawesi Tengah|-0.37|121.9
+Gorontalo|Gorontalo|0.54|123.06
+Manado|Sulawesi Utara|1.47|124.84
+Bunaken|Sulawesi Utara|1.62|124.76
+Ambon|Maluku|-3.7|128.18
+Banda Neira|Maluku|-4.52|129.9
+Ternate|Maluku Utara|0.79|127.38
+Sorong|Papua Barat Daya|-0.88|131.25
+Raja Ampat|Papua Barat Daya|-0.56|130.6
+Manokwari|Papua Barat|-0.86|134.06
+Jayapura|Papua|-2.53|140.72
+Wamena|Papua Pegunungan|-4.1|138.95
+Merauke|Papua Selatan|-8.5|140.4
+Mamuju|Sulawesi Barat|-2.68|118.89
+Nabire|Papua Tengah|-3.37|135.50
+Singapura|Singapura|1.29|103.85
+Kuala Lumpur|Malaysia|3.14|101.69
+Penang|Malaysia|5.41|100.33
+Kota Kinabalu|Malaysia|5.98|116.07
+Bangkok|Thailand|13.75|100.5
+Phuket|Thailand|7.89|98.39
+Chiang Mai|Thailand|18.79|98.98
+Hanoi|Vietnam|21.03|105.85
+Da Nang|Vietnam|16.05|108.2
+Ho Chi Minh|Vietnam|10.78|106.7
+Siem Reap|Kamboja|13.36|103.86
+Manila|Filipina|14.6|120.98
+Hong Kong|Hong Kong|22.32|114.17
+Taipei|Taiwan|25.03|121.57
+Seoul|Korea Selatan|37.57|126.98
+Busan|Korea Selatan|35.18|129.08
+Jeju|Korea Selatan|33.5|126.53
+Tokyo|Jepang|35.68|139.69
+Kyoto|Jepang|35.01|135.77
+Osaka|Jepang|34.69|135.5
+Sapporo|Jepang|43.06|141.35
+Beijing|Tiongkok|39.9|116.4
+Shanghai|Tiongkok|31.23|121.47
+Makkah|Arab Saudi|21.42|39.83
+Madinah|Arab Saudi|24.47|39.61
+Jeddah|Arab Saudi|21.49|39.19
+Dubai|Uni Emirat Arab|25.2|55.27
+Doha|Qatar|25.29|51.53
+Istanbul|Turki|41.01|28.98
+Kapadokia|Turki|38.64|34.83
+Kairo|Mesir|30.04|31.24
+Paris|Prancis|48.86|2.35
+London|Inggris|51.51|-0.13
+Amsterdam|Belanda|52.37|4.9
+Roma|Italia|41.9|12.5
+Venesia|Italia|45.44|12.32
+Barcelona|Spanyol|41.39|2.17
+Zurich|Swiss|47.37|8.54
+Interlaken|Swiss|46.69|7.86
+Praha|Ceko|50.08|14.44
+Berlin|Jerman|52.52|13.4
+Sydney|Australia|-33.87|151.21
+Melbourne|Australia|-37.81|144.96
+Perth|Australia|-31.95|115.86
+Auckland|Selandia Baru|-36.85|174.76
+New York|Amerika Serikat|40.71|-74.01
+Los Angeles|Amerika Serikat|34.05|-118.24
+New Delhi|India|28.61|77.21
+Agra|India|27.18|78.01
+Kathmandu|Nepal|27.72|85.32
+Male|Maladewa|4.18|73.51

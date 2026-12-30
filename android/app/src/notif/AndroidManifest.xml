@@ -1,0 +1,41 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Hanya versi "notif". Google Play Protect memblokir pemasangan APK dengan layanan ini dari berkas biasa di Indonesia,
+         jadi versi ini dipasang lewat kabel USB dan versi "biasa" tidak memuatnya. -->
+    <queries>
+        <package android:name="co.id.bankbsi.superapp"/>
+        <package android:name="com.alloapp.yump"/>
+        <package android:name="com.bca"/>
+        <package android:name="com.bca.mybca.omni.android"/>
+        <package android:name="com.bcadigital.blu"/>
+        <package android:name="com.bnc.finance"/>
+        <package android:name="com.bsm.activity2"/>
+        <package android:name="com.btpn.dc"/>
+        <package android:name="com.gojek.app"/>
+        <package android:name="com.gojek.gopay"/>
+        <package android:name="com.jago.digitalBanking"/>
+        <package android:name="com.ocbcnisp.onemobileapp"/>
+        <package android:name="com.shopee.id"/>
+        <package android:name="com.shopeepay.id"/>
+        <package android:name="com.telkom.mwallet"/>
+        <package android:name="id.bmri.livin"/>
+        <package android:name="id.bni.wondr"/>
+        <package android:name="id.co.bankbkemobile.digitalbank"/>
+        <package android:name="id.co.bri.brimo"/>
+        <package android:name="id.co.btn.mobilebanking.android"/>
+        <package android:name="id.co.cimbniaga.mobile.android"/>
+        <package android:name="id.dana"/>
+        <package android:name="net.myinfosys.PermataMobileX"/>
+        <package android:name="ovo.id"/>
+    </queries>
+    <application>
+        <service
+            android:name=".DengarNotif"
+            android:exported="false"
+            android:label="Harikita"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter><action android:name="android.service.notification.NotificationListenerService"/></intent-filter>
+            <meta-data android:name="android.service.notification.default_filter_types" android:value="alerting|silent"/>
+            <meta-data android:name="android.service.notification.disabled_filter_types" android:value="ongoing|conversations"/>
+        </service>
+    </application>
+</manifest>

@@ -1,0 +1,234 @@
+name: danish
+description: "Keuangan, liburan, dan jadwal dalam satu aplikasi."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.5.0+6
+
+environment:
+  sdk: ^3.14.2
+dependencies:
+  flutter_localizations:
+    sdk: flutter
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.4.8
+  path_provider: ^2.1.7
+  path: ^1.9.1
+  path_parsing: ^1.1.0
+  photo_manager: ^3.12.0
+  image_picker: ^1.2.4
+  camera: ^0.12.2
+  geolocator: ^14.2.0
+  geocoding: ^5.1.0
+  share_plus: ^13.3.1
+  file_picker: ^13.6.3
+  archive: ^4.8.3
+  flutter_local_notifications: ^23.2.0
+  timezone: ^0.11.2
+  google_mlkit_text_recognition: ^1.0.3
+  intl: ^0.20.3
+  wakelock_plus: ^1.8.0
+  local_auth: ^3.0.4
+  video_player: ^2.14.1
+  crypto: ^3.0.8
+  pdfrx: ^3.9.1
+  pdf: ^3.14.0
+  xml: ^7.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.8
+flutter:
+  default-flavor: biasa
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/musik/
+    - assets/seni/
+    - assets/bunyi/
+  fonts:
+    - family: Gabarito
+      fonts:
+        - asset: assets/fonts/Gabarito-Bold.ttf
+          weight: 700
+    - family: Figtree
+      fonts:
+        - asset: assets/fonts/Figtree-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Figtree-SemiBold.ttf
+          weight: 600
+    # Huruf buku tempel, semuanya berlisensi terbuka (lihat assets/fonts/buku/LISENSI.txt)
+    - family: Alfa Slab One
+      fonts:
+        - asset: assets/fonts/buku/AlfaSlabOne.ttf
+    - family: Amatic SC
+      fonts:
+        - asset: assets/fonts/buku/AmaticSC.ttf
+    - family: Anton
+      fonts:
+        - asset: assets/fonts/buku/Anton.ttf
+    - family: Archivo Black
+      fonts:
+        - asset: assets/fonts/buku/ArchivoBlack.ttf
+    - family: Audiowide
+      fonts:
+        - asset: assets/fonts/buku/Audiowide.ttf
+    - family: Baloo 2
+      fonts:
+        - asset: assets/fonts/buku/Baloo2.ttf
+    - family: Bebas Neue
+      fonts:
+        - asset: assets/fonts/buku/BebasNeue.ttf
+    - family: Berkshire Swash
+      fonts:
+        - asset: assets/fonts/buku/BerkshireSwash.ttf
+    - family: Bungee
+      fonts:
+        - asset: assets/fonts/buku/Bungee.ttf
+    - family: Cabin Sketch
+      fonts:
+        - asset: assets/fonts/buku/CabinSketch.ttf
+    - family: Caveat
+      fonts:
+        - asset: assets/fonts/buku/Caveat.ttf
+    - family: Chewy
+      fonts:
+        - asset: assets/fonts/buku/Chewy.ttf
+    - family: Cormorant Garamond
+      fonts:
+        - asset: assets/fonts/buku/CormorantGaramond.ttf
+    - family: Courier Prime
+      fonts:
+        - asset: assets/fonts/buku/CourierPrime.ttf
+    - family: Delius
+      fonts:
+        - asset: assets/fonts/buku/Delius.ttf
+    - family: Delius Swash Caps
+      fonts:
+        - asset: assets/fonts/buku/DeliusSwashCaps.ttf
+    - family: El Messiri
+      fonts:
+        - asset: assets/fonts/buku/ElMessiri.ttf
+    - family: Fredoka
+      fonts:
+        - asset: assets/fonts/buku/Fredoka.ttf
+    - family: Gochi Hand
+      fonts:
+        - asset: assets/fonts/buku/GochiHand.ttf
+    - family: Great Vibes
+      fonts:
+        - asset: assets/fonts/buku/GreatVibes.ttf
+    - family: Homemade Apple
+      fonts:
+        - asset: assets/fonts/buku/HomemadeApple.ttf
+    - family: IM Fell English
+      fonts:
+        - asset: assets/fonts/buku/IMFellEnglish.ttf
+    - family: Kalam
+      fonts:
+        - asset: assets/fonts/buku/Kalam.ttf
+    - family: La Belle Aurore
+      fonts:
+        - asset: assets/fonts/buku/LaBelleAurore.ttf
+    - family: Lilita One
+      fonts:
+        - asset: assets/fonts/buku/LilitaOne.ttf
+    - family: Limelight
+      fonts:
+        - asset: assets/fonts/buku/Limelight.ttf
+    - family: Lobster
+      fonts:
+        - asset: assets/fonts/buku/Lobster.ttf
+    - family: Lobster Two
+      fonts:
+        - asset: assets/fonts/buku/LobsterTwo.ttf
+    - family: Londrina Solid
+      fonts:
+        - asset: assets/fonts/buku/LondrinaSolid.ttf
+    - family: Mali
+      fonts:
+        - asset: assets/fonts/buku/Mali.ttf
+    - family: Marcellus
+      fonts:
+        - asset: assets/fonts/buku/Marcellus.ttf
+    - family: Nothing You Could Do
+      fonts:
+        - asset: assets/fonts/buku/NothingYouCouldDo.ttf
+    - family: Old Standard TT
+      fonts:
+        - asset: assets/fonts/buku/OldStandardTT.ttf
+    - family: Oleo Script
+      fonts:
+        - asset: assets/fonts/buku/OleoScript.ttf
+    - family: Pacifico
+      fonts:
+        - asset: assets/fonts/buku/Pacifico.ttf
+    - family: Parisienne
+      fonts:
+        - asset: assets/fonts/buku/Parisienne.ttf
+    - family: Patrick Hand
+      fonts:
+        - asset: assets/fonts/buku/PatrickHand.ttf
+    - family: Permanent Marker
+      fonts:
+        - asset: assets/fonts/buku/PermanentMarker.ttf
+    - family: Pirata One
+      fonts:
+        - asset: assets/fonts/buku/PirataOne.ttf
+    - family: Playfair Display
+      fonts:
+        - asset: assets/fonts/buku/PlayfairDisplay.ttf
+    - family: Poiret One
+      fonts:
+        - asset: assets/fonts/buku/PoiretOne.ttf
+    - family: Reem Kufi
+      fonts:
+        - asset: assets/fonts/buku/ReemKufi.ttf
+    - family: Reenie Beanie
+      fonts:
+        - asset: assets/fonts/buku/ReenieBeanie.ttf
+    - family: Satisfy
+      fonts:
+        - asset: assets/fonts/buku/Satisfy.ttf
+    - family: Schoolbell
+      fonts:
+        - asset: assets/fonts/buku/Schoolbell.ttf
+    - family: Shadows Into Light
+      fonts:
+        - asset: assets/fonts/buku/ShadowsIntoLight.ttf
+    - family: Shrikhand
+      fonts:
+        - asset: assets/fonts/buku/Shrikhand.ttf
+    - family: Sniglet
+      fonts:
+        - asset: assets/fonts/buku/Sniglet.ttf
+    - family: Special Elite
+      fonts:
+        - asset: assets/fonts/buku/SpecialElite.ttf
+    - family: Staatliches
+      fonts:
+        - asset: assets/fonts/buku/Staatliches.ttf
+    - family: Stardos Stencil
+      fonts:
+        - asset: assets/fonts/buku/StardosStencil.ttf
+    - family: Tilt Neon
+      fonts:
+        - asset: assets/fonts/buku/TiltNeon.ttf
+    - family: Titan One
+      fonts:
+        - asset: assets/fonts/buku/TitanOne.ttf
+    - family: UnifrakturCook
+      fonts:
+        - asset: assets/fonts/buku/UnifrakturCook.ttf
+    - family: VT323
+      fonts:
+        - asset: assets/fonts/buku/VT323.ttf
+    - family: Yellowtail
+      fonts:
+        - asset: assets/fonts/buku/Yellowtail.ttf
+    - family: Yeseva One
+      fonts:
+        - asset: assets/fonts/buku/YesevaOne.ttf

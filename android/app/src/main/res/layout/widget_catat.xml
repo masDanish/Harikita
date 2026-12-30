@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_latar" android:gravity="center_vertical" android:orientation="vertical" android:padding="14dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal">
+    <LinearLayout android:id="@+id/atas" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center_vertical" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Harikita" android:textColor="#F5B93A" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/teks" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" />
+    </LinearLayout>
+        <ImageView android:id="@+id/suara" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginStart="8dp" android:background="@drawable/widget_putih" android:contentDescription="@string/ucapkan" android:padding="12dp" android:src="@drawable/ic_suara" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:id="@+id/keluar" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="8dp" android:background="@drawable/widget_emas" android:gravity="center" android:maxLines="1" android:text="Keluar" android:textColor="#3A0716" android:textSize="14sp" android:textStyle="bold" />
+        <TextView android:id="@+id/masuk" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="8dp" android:background="@drawable/widget_putih" android:gravity="center" android:maxLines="1" android:text="Masuk" android:textColor="#8D1738" android:textSize="14sp" android:textStyle="bold" />
+        <TextView android:id="@+id/struk" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="0dp" android:background="@drawable/widget_putih" android:gravity="center" android:maxLines="1" android:text="Struk" android:textColor="#8D1738" android:textSize="14sp" android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>
